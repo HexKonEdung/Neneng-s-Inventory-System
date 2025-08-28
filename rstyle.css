@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #e2c1a7, #f5d7c0, #d9a984);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #5a3e2b;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    text-align: left;
+    font-weight: bold;
+    color: #4a3b2f;
+}
+
+input {
+    color: black;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    padding: 8px 15px;
+    width: 100%;
+    outline: none;
+}
+
+.Tfname,
+.Tfemail,
+.Tfpass {
+    height: 35px;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.regbtn,
+.clearbtn {
+    background-color: rgb(95, 95, 95);
+    border: none;
+    color: white;
+    width: 120px;
+    height: 35px;
+    margin: 10px;
+    border-radius: 25px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+}
+
+.regbtn:hover,
+.clearbtn:hover {
+    background-color: rgb(70, 70, 70);
+    transform: scale(1.05);
+}
+
+.login-text {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #4a3b2f;
+}
+
+.login-text a {
+    color: #5a3e2b;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.login-text a:hover {
+    color: #d18b47;
+    text-decoration: underline;
+}

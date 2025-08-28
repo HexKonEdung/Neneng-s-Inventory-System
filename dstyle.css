@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Container */
+.container {
+  padding: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Card UI */
+.card {
+  background: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons, Inputs, Selects */
+button,
+select,
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addBtn {
+  background: #0066ff;
+  color: white;
+}
+
+#addBtn:hover {
+  background: #0044cc;
+}
+
+.all-btn {
+  padding: 10px 16px;
+  background: #e0e7ff;
+  border: none;
+  border-radius: 8px;
+  color: #1d4ed8;
+  font-weight: bold;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.all-btn:hover {
+  background: #c7d2fe;
+}
+
+/* Form */
+.form-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+input,
+select {
+  border: 1px solid #ddd;
+  flex: 1;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background: #f0f4ff;
+}
+
+/* Status badges */
+.status {
+  padding: 6px 12px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.expired {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status.active {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+/* Action buttons */
+.action-btn {
+  border: none;
+  padding: 6px 10px;
+  margin: 2px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn {
+  background: #facc15;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background: #eab308;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* Header Row */
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+#searchBar {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 220px;
+  transition: 0.3s;
+}
+
+#searchBar:focus {
+  border-color: #0066ff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 102, 255, 0.3);
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #0066ff, #00c3ff);
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #e74c3c;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c0392b;
+}
+
+/* 📌 Inventory + Activity Layout */
+.inventory-layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.inventory-card {
+  flex: 3;
+}
+
+.recents-panel {
+  flex: 1;
+  max-width: 300px;
+  background: #fafafa;
+  border-left: 3px solid #0066ff;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.recents-panel h2 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #0066ff;
+}
+
+.recents-panel ul {
+  list-style: none;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 14px;
+}
+
+.recents-panel li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .inventory-layout {
+    flex-direction: column;
+  }
+
+  .recents-panel {
+    max-width: 100%;
+    border-left: none;
+    border-top: 3px solid #0066ff;
+  }
+}
